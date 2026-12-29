@@ -1,6 +1,6 @@
 # ZombieMario
 
-Game Boy Advance game written in C with the [tonc](https://www.coranac.com/tonc/text/) library (2017).
+Game Boy Advance game written in C with the [tonc](https://www.coranac.com/tonc/text/) library (2017). Controls: left and right to move, up to jump.
 
 Status: finished student project, not maintained.
 
